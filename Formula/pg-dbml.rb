@@ -1,9 +1,9 @@
 class PgDbml < Formula
   desc "Pure SQL exporter from PostgreSQL to DBML"
   homepage "https://github.com/heptau/pg_dbml"
-  url "https://github.com/heptau/pg_dbml/releases/download/v1.1.3/pg_dbml-1.1.3.tar.gz"
-  sha256 "2085675e4563d23abfd86872ea315b98c5e846df6d5ddf50577f70ddfb1edc05"
-  version "1.1.3"
+  url "https://github.com/heptau/pg_dbml/releases/download/v1.2.0/pg_dbml-1.2.0.tar.gz"
+  sha256 "94351cac8fb619aa427ae7f53ed87ff81eb23d2b03405fc74c0b7c9ae44b1102"
+  version "1.2.0"
 
   depends_on "libpq"
 

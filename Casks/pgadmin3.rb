@@ -1,5 +1,5 @@
 cask "pgadmin3" do
-  version "2026.11.04"
+  version "2026.11.30"
   name "pgAdmin III"
   desc "Native PostgreSQL administration GUI (community fork of pgAdmin III)"
   homepage "https://github.com/heptau/pgadmin3"
@@ -8,7 +8,7 @@ cask "pgadmin3" do
   depends_on macos: :monterey
 
   url "https://github.com/heptau/pgadmin3/releases/download/v#{version}/pgAdmin3-#{version}-macos-arm64.zip"
-  sha256 "82de0bfb99be56e927ecd45231e04d817683ec909141a70d043c169f2d36704f"
+  sha256 "313d2f245c4b014cf3eec0c09693199566ade64cb5bb4036258a0e74c51389e2"
 
   app "pgAdmin III.app"
 

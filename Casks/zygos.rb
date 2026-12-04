@@ -1,13 +1,13 @@
 cask "zygos" do
-  version "0.1.0"
+  version "0.2.0"
 
   on_arm do
-    sha256 "5a892345fb129d984a2560575c29a7e5df14395e69e5f2fac4c7923f696d6621"
+    sha256 "579a5bad74c353c233325bad79d5ef206ec756f20fe7ad407390be8fbf857024"
 
     url "https://github.com/heptau/zygos/releases/download/v#{version}/Zygos-macOS-arm64.zip"
   end
   on_intel do
-    sha256 "8f6d493484012ef447965a439f54232fc06ce256201d9ecb21cae985f6ca792f"
+    sha256 "b1e134cc208e1acfecadfadead1d8013f5c00b58fe7528dfb21dab3935276c36"
 
     url "https://github.com/heptau/zygos/releases/download/v#{version}/Zygos-macOS-x64.zip"
   end

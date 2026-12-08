@@ -1,17 +1,17 @@
 cask "pgarachne-app" do
-  version "3.0.1"
+  version "3.1.0"
   name "PgArachne"
   desc "GUI wrapper for PgArachne"
   homepage "https://www.pgarachne.com/"
 
   on_arm do
     url "https://github.com/heptau/pgarachne/releases/download/v#{version}/pgarachne-macos-arm64-app.zip"
-    sha256 "a7d81d283d5846aa206ade0ed70cec6d01b45ff0ccb998646bb06dda70323deb"
+    sha256 "018c4da0c306ba033d497f799a3e0151e4025caeb3a145dea6933515fc71aadb"
   end
 
   on_intel do
     url "https://github.com/heptau/pgarachne/releases/download/v#{version}/pgarachne-macos-amd64-app.zip"
-    sha256 "74378bd2754866b04d863c27578f46ae500af3b1820ec8ed2a4fe3eb53840d70"
+    sha256 "4b1827d42afa37bd205bf59eca75a522e045dac1cbad5f678b7b343f5604b450"
   end
 
   app "PgArachne.app"

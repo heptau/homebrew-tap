@@ -1,13 +1,13 @@
 cask "omnidb" do
-  version "5.6.0"
+  version "5.6.1"
 
   on_arm do
-    sha256 "4cf80b14ed25ff76d1028b4bee8228757dbbe789b8115a81693db43acf9f39e2"
+    sha256 "afaf38494dd34549fb9c8e6a2220563e0ed86f1bc8cf2052c5ff121cc6f0ad5f"
 
     url "https://github.com/heptau/omnidb/releases/download/v#{version}/OmniDB-macOS-osx-arm64.zip"
   end
   on_intel do
-    sha256 "a903dd034848db2a7f643b52032225f534341b159f3f232915ef390e338a25c5"
+    sha256 "f23400143304c5467b9a9080aee6edb5f61aba14c81acca44381c89191c739d3"
 
     url "https://github.com/heptau/omnidb/releases/download/v#{version}/OmniDB-macOS-osx-x64.zip"
   end

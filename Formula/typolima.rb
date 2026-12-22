@@ -5,12 +5,12 @@
 class Typolima < Formula
   desc "Conservative typographic fixer for HTML, PHP and text"
   homepage "https://github.com/heptau/typolima"
-  version "1.4.0"
+  version "1.4.1"
   depends_on :macos
 
   if Hardware::CPU.intel?
-    url "https://github.com/heptau/typolima/releases/download/v1.4.0/typolima-1.4.0-darwin-amd64.tar.gz"
-    sha256 "1254187aebbf97606b07a2faaf8df86d4640d001cb27414660db0c5899c95e9f"
+    url "https://github.com/heptau/typolima/releases/download/v1.4.1/typolima-1.4.1-darwin-amd64.tar.gz"
+    sha256 "8879aa21bffe1af35b3bc65da06df0543e2f92b4a8ee6e0fe16698659f9f8204"
 
     define_method(:install) do
       # We ignore the go-dummy and install the real python one
@@ -18,8 +18,8 @@ class Typolima < Formula
     end
   end
   if Hardware::CPU.arm?
-    url "https://github.com/heptau/typolima/releases/download/v1.4.0/typolima-1.4.0-darwin-arm64.tar.gz"
-    sha256 "1347ebe786631e380c7f44f468600609cf93abd342f31e5fbd12202bd8c912f5"
+    url "https://github.com/heptau/typolima/releases/download/v1.4.1/typolima-1.4.1-darwin-arm64.tar.gz"
+    sha256 "331c3fd1e7f954e2479885a82112839775afaaea9f7307399640717fae2b4e8c"
 
     define_method(:install) do
       # We ignore the go-dummy and install the real python one

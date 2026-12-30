@@ -1,30 +1,34 @@
 class PgProcrustes < Formula
   desc "Fast, flexible PostgreSQL SQL formatter"
   homepage "https://github.com/heptau/pg_procrustes"
-  version "0.7.0"
+  version "0.8.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/heptau/pg_procrustes/releases/download/v0.7.0/pg_procrustes-0.7.0-darwin-arm64.tar.gz"
-      sha256 "87c217f9510979b39e8c638df0064317d05831d05af5ea8d27afbd1f1b8afa0f"
+      url "https://github.com/heptau/pg_procrustes/releases/download/v0.8.0/pg_procrustes-0.8.0-darwin-arm64.tar.gz"
+      sha256 "4c1b5fb022e7231c287d5be4969df51780e94196dbb8db00dbfe97942d0b18e4"
+    end
+    on_intel do
+      url "https://github.com/heptau/pg_procrustes/releases/download/v0.8.0/pg_procrustes-0.8.0-darwin-amd64.tar.gz"
+      sha256 "bf4ee3ccba02675b1bcba69946ec2e2f38659b46c2786962dae3d5e4629bc75f"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/heptau/pg_procrustes/releases/download/v0.7.0/pg_procrustes-0.7.0-linux-arm64.tar.gz"
-      sha256 "4632f14088e1c1f39f412f8d6837adbdcef9b91b12899b54ee01aa09a5f30708"
+      url "https://github.com/heptau/pg_procrustes/releases/download/v0.8.0/pg_procrustes-0.8.0-linux-arm64.tar.gz"
+      sha256 "7447b42a448814615ee68c2f59c03db429a22f268194432f9444b84d2c9d7d9f"
     end
     on_intel do
-      url "https://github.com/heptau/pg_procrustes/releases/download/v0.7.0/pg_procrustes-0.7.0-linux-amd64.tar.gz"
-      sha256 "2e127b90d57f7cb08f655ccab6e1517cf1828202ea0f2759fc5c45e55542551c"
+      url "https://github.com/heptau/pg_procrustes/releases/download/v0.8.0/pg_procrustes-0.8.0-linux-amd64.tar.gz"
+      sha256 "1c3cd2c7ecea2f80a610f375a7e9a8e000a59e63ec65642c176c44715cfede34"
     end
   end
 
   def install
     bin.install "pg_procrustes"
-    #  in a config is looked up in ../share/pg_procrustes/templates next to the binary
+    # `template: name` in a config is looked up in ../share/pg_procrustes/templates next to the binary
     (share/"pg_procrustes").install "templates"
   end
 
